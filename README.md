@@ -1,4 +1,4 @@
 # Quiz
 ## Students
-Fikir Legesse
-Yeabsira Geremew
+- Fikir Legesse
+- Yeabsira Geremew
